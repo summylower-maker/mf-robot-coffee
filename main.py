@@ -1,11 +1,12 @@
 """Tiny Robot Coffee Buddy Art Jam entry.
 
-Writes one AI-generated picture of a tiny robot buddy holding a cup of
-coffee to /output/entry.png.
+Writes one picture of a tiny robot buddy holding a cup of coffee to
+/output/entry.png.
 
-The picture: a cute little robot with big shiny eyes, a small happy smile
-and rosy cheeks, holding a steaming cup of coffee with both hands. Warm
-cream background, the robot fills the frame.
+The picture: ann's own pixel-art tiny robot barista in a cozy coffee shop,
+holding a steaming cup of coffee on a tray. The robot is the clear central
+subject. The landscape original was center-cropped to a square and resized
+to 1024x1024, keeping the pixel-art look.
 """
 
 import os
